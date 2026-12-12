@@ -154,7 +154,7 @@ async function typeChristmasTitle() {
     const title = document.querySelector(".christmas-text");
     const cursor = document.querySelector(".title-cursor");
 
-    const text = "MERRY CHRISTMAS Quỳnh Lê";
+    const text = "MERRY CHRISTMAS";
 
     title.textContent = "";
     cursor.style.display = "inline-block";
